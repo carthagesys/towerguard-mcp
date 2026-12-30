@@ -2,7 +2,7 @@
 
 [![TowerGuard](https://www.gettowerguard.com/api/badge?domain=www.gettowerguard.com)](https://www.gettowerguard.com/?domain=www.gettowerguard.com)
 
-Token-optimized **Model Context Protocol (MCP)** server for [TowerGuard](https://www.gettowerguard.com) passive HTTP, TLS, security header, cookie-flag, and SPF/DMARC launch audits. Built by [Carthage Systems](https://carthagesystems.com).
+Token-optimized **Model Context Protocol (MCP)** server for [TowerGuard](https://www.gettowerguard.com) passive HTTP, TLS, security header, cookie-flag, and SPF/DMARC launch audits. Built by [Carthage Systems](https://carthagesystems.com). Listed on [Glama](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp).
 
 ## Why Token-Optimized?
 
@@ -32,6 +32,8 @@ Most security MCP tools return multi-kilobyte raw header dumps that waste LLM co
 Strictly passive public HTTP, TLS, and DNS checks only. Zero probing of hidden paths, zero login/auth bypass, zero raw cookie value storage. Not a penetration test.
 
 For batch audits (up to 50 domains) and store enrichment, see our Apify Actors:
+- [Domain Contact Enricher (Flat $4/1K Domains)](https://apify.com/carthagesys/domain-contact-enricher)
 - [Launch Security Scout](https://apify.com/carthagesys/carthage-launch-security-scout)
 - [Domain Intel Scout](https://apify.com/carthagesys/carthage-domain-intel-scout)
 - [Shopify Store Intel](https://apify.com/carthagesys/carthage-shopify-store-intel)
+- [AI Search & llms.txt GEO Auditor](https://apify.com/carthagesys/carthage-llms-txt-geo-auditor)
