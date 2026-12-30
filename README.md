@@ -2,7 +2,7 @@
 
 [![TowerGuard](https://www.gettowerguard.com/api/badge?domain=www.gettowerguard.com)](https://www.gettowerguard.com/?domain=www.gettowerguard.com)
 
-Token-optimized **Model Context Protocol (MCP)** server for [TowerGuard](https://www.gettowerguard.com) passive HTTP, TLS, security header, cookie-flag, and SPF/DMARC launch audits. Built by [Carthage Systems](https://carthagesystems.com). Listed on [Glama](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp).
+Token-optimized **Model Context Protocol (MCP)** server for [TowerGuard](https://www.gettowerguard.com) passive HTTP, TLS, security header, cookie-flag, and SPF/DMARC launch audits. Built by [Carthage Systems](https://carthagesystems.com). Listed on [Glama](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp) and [npm](https://www.npmjs.com/package/towerguard-mcp).
 
 ## Why Token-Optimized?
 
@@ -21,7 +21,7 @@ Most security MCP tools return multi-kilobyte raw header dumps that waste LLM co
   "mcpServers": {
     "towerguard": {
       "command": "npx",
-      "args": ["-y", "github:carthagesys/towerguard-mcp"]
+      "args": ["-y", "towerguard-mcp"]
     }
   }
 }

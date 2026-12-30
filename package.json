@@ -4,7 +4,7 @@
   "description": "Token-optimized MCP server for passive HTTP, TLS, security header, and SPF/DMARC launch audits via TowerGuard.",
   "type": "module",
   "bin": {
-    "towerguard-mcp": "./src/index.js"
+    "towerguard-mcp": "src/index.js"
   },
   "files": [
     "src/",
@@ -28,7 +28,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/carthagesys/towerguard-mcp.git"
+    "url": "git+https://github.com/carthagesys/towerguard-mcp.git"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
