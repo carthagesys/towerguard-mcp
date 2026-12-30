@@ -1,6 +1,8 @@
 # towerguard-mcp
 
 [![TowerGuard](https://www.gettowerguard.com/api/badge?domain=www.gettowerguard.com)](https://www.gettowerguard.com/?domain=www.gettowerguard.com)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-carthagesys-towerguard-mcp-c733beb1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-carthagesys-towerguard-mcp-c733beb1)
+
 
 Token-optimized **Model Context Protocol (MCP)** server for [TowerGuard](https://www.gettowerguard.com) passive HTTP, TLS, security header, cookie-flag, and SPF/DMARC launch audits. Built by [Carthage Systems](https://carthagesystems.com). Listed on [Glama](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp).
 
