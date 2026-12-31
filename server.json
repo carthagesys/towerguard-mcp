@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.carthagesys/towerguard-mcp",
+  "description": "Token-optimized MCP server for passive HTTP, TLS, security header, and SPF/DMARC launch audits via TowerGuard.",
+  "repository": {
+    "url": "https://github.com/carthagesys/towerguard-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "towerguard-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
