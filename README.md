@@ -58,4 +58,6 @@ Run our passive HTTP/DNS engines on thousands of domains via Apify Store (pay-pe
 Need a human-verified checklist delivered async within 24 hours (no calls, no admin access)?
 
 - Start an intake request at [carthagesystems.com/intake](https://www.carthagesystems.com/intake)
+- Read the live [124-Launch Security Benchmark](https://www.gettowerguard.com/benchmark) or run a free scan at [gettowerguard.com](https://www.gettowerguard.com)
+- Agencies managing multiple domains: [Agency 25-Domain Monitor ($149/mo)](https://www.gettowerguard.com/api/checkout?product=agency)
 - Explore our free MIT Shopify CLI: [carthagesys/shopify-scripttag-audit](https://github.com/carthagesys/shopify-scripttag-audit)
