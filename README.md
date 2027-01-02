@@ -13,6 +13,7 @@ Token-optimized **Model Context Protocol (MCP)** server for [TowerGuard](https:/
 - **npm**: [`towerguard-mcp@0.1.1`](https://www.npmjs.com/package/towerguard-mcp)
 - **Glama (Grade A)**: [carthagesys/towerguard-mcp](https://glama.ai/mcp/servers/carthagesys/towerguard-mcp)
 - **mcpservers.org**: [carthagesys/towerguard-mcp](https://mcpservers.org/servers/carthagesys/towerguard-mcp)
+- **AI Anytime MCP Directory**: [towerguard-mcp](https://mcp.aianytime.net/s/towerguard-mcp/)
 
 ## Why Token-Optimized?
 
